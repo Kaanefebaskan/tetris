@@ -1,11 +1,14 @@
 # Tetris
 
+Online oyna: **[Kaanefebaskan.github.io/tetris](https://Kaanefebaskan.github.io/tetris/)**
+
+
 Tarayicida calisan klasik Tetris. Tek klasor, sifir bagimlilik: `index.html` dosyasini acman yeterli.
 
 ## Calistirma
 
 ```bash
-git clone https://github.com/KULLANICI_ADI/tetris.git
+git clone https://github.com/Kaanefebaskan/tetris.git
 cd tetris
 start index.html   # Windows / open index.html (macOS) / xdg-open (Linux)
 ```
