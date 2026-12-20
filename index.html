@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tetris</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>TETRIS</h1>
+  <div class="game">
+    <section class="board-wrap">
+      <canvas id="board" width="300" height="600" aria-label="Tetris tahtasi"></canvas>
+      <div id="overlay" class="overlay" hidden>
+        <p id="overlay-text">HAZIR</p>
+        <button id="overlay-btn" type="button">BASLAT</button>
+      </div>
+    </section>
+    <aside class="side">
+      <div class="panel">
+        <span class="label">SKOR</span>
+        <span id="score" class="value">0</span>
+      </div>
+      <div class="panel">
+        <span class="label">REKOR</span>
+        <span id="hi-score" class="value">0</span>
+      </div>
+      <div class="panel">
+        <span class="label">SEVIYE</span>
+        <span id="level" class="value">1</span>
+      </div>
+      <div class="panel">
+        <span class="label">SATIR</span>
+        <span id="lines" class="value">0</span>
+      </div>
+      <div class="panel sound">
+        <button id="sound-toggle" type="button" aria-pressed="true">&#9835; SES: ACIK</button>
+      </div>
+      <div class="panel next">
+        <span class="label">SONRAKI</span>
+        <canvas id="next" width="120" height="120"></canvas>
+      </div>
+      <div class="panel keys">
+        <span class="label">TUSLAR</span>
+        <ul>
+          <li><b>&#8592; &#8594;</b> kaydir</li>
+          <li><b>&#8593;</b> cevir</li>
+          <li><b>&#8595;</b> hizli dus</li>
+          <li><b>Bosluk</b> birak</li>
+          <li><b>P</b> duraklat</li>
+          <li><b>R</b> yeniden</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>
+<script src="js/sfx.js"></script>
+<script src="js/tetris.js"></script>
+</body>
+</html>
